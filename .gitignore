@@ -1,3 +1,6 @@
+# Credentials
+tmp_cred.txt
+
 # Environment variables
 .env
 .env.*
